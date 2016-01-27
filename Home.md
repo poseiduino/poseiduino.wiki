@@ -3,7 +3,7 @@
 ## 27.02.2016
 
 - There were some interrupts. Reason unknown so far.
-- Although both NanonESP were in the same environment, results were different. Changed LED. 
+- Although both NanoESPs were in the same environment, results were different. Changed LED. 
 - Powerbank empty after 22 hours with two NanoESPs. Charging ...
 - Revised shield: works fine ...
 
