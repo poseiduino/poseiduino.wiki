@@ -12,5 +12,6 @@
 -- NanoESP in Living Room
 -- NanoESP in Kitchen
 - NanoESP worked 2 hours only with battery (9V). Connected to powerbank.
+- Thingspeak Channel 'Light, Berlin' at https://thingspeak.com/channels/81896
 
 
