@@ -1,1 +1,16 @@
-Welcome to the poseiduino wiki!
+# Journal
+
+## 27.02.2016
+
+- There were some interrupts. Reason unknown so far.
+- Although both NanonESP were in the same environment, results were different. Changed LED. 
+- Powerbank empty after 22 hours with two NanoESPs. Charging ...
+
+## 26.02.16
+- Established first test environment:
+-- Raspberry Pi / Arduino Uno in Office
+-- NanoESP in Living Room
+-- NanoESP in Kitchen
+- NanoESP worked 2 hours only with battery (9V). Connected to powerbank.
+
+
