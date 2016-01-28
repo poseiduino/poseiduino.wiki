@@ -2,6 +2,7 @@
 
 ## 28.02.2016
 
+- Soldered my first Arduino Shield! Breakthrough!
 - It's a sunny morning in Berlin! And, both Nanos show the same results: https://thingspeak.com/channels/81896
 - Cleared channel on thingspeak.
 
