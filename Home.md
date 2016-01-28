@@ -1,4 +1,9 @@
-# Journal
+# Diary
+
+## 28.02.2016
+
+- It's a sunny day in Berlin! And, both Nanos show the same results.
+- Cleared channel on thingspeak.
 
 ## 27.02.2016
 
