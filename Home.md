@@ -2,7 +2,7 @@
 
 ## 28.02.2016
 
-- It's a sunny day in Berlin! And, both Nanos show the same results.
+- It's a sunny day in Berlin! And, both Nanos show the same results: https://thingspeak.com/channels/81896
 - Cleared channel on thingspeak.
 
 ## 27.02.2016
