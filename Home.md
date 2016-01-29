@@ -3,10 +3,15 @@
 ## 28.02.2016
 
 - Started reading about servos. It's easy. We need an oar!
-- And another one: reduced first NanoESP-Shield to size if 4x5 dots! Analoge input moved from A0 to A7.
+- And another one: reduced first NanoESP-Shield to size if 4x4 dots! Analoge input moved from A0 to A7.
+
+[[/images/nanoESP_shield_light2.JPG]]
+
 - Soldered my first Arduino Uno Shield! Breakthrough!
 - It's a sunny morning in Berlin! And, both Nanos show the same results: https://thingspeak.com/channels/81896
 - Cleared channel on thingspeak.
+
+[[/images/arduinoUno_shield_light.JPG]]
 
 ## 27.02.2016
 
@@ -24,5 +29,6 @@
 - Thingspeak Channel 'Light, Berlin' at https://thingspeak.com/channels/81896
 - Soldered my first shield for NanoESP: circuit worked, but delivered always same value.
 
+[[/images/nanoESP_shield_light1.JPG]]
 
 
