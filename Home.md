@@ -2,7 +2,9 @@
 
 ## 28.02.2016
 
-- Soldered my first Arduino Shield! Breakthrough!
+- Started reading about servos. It's easy. We need an oar!
+- And another one: reduced first NanoESP-Shield to size if 4x5 dots! Analoge input moved from A0 to A7.
+- Soldered my first Arduino Uno Shield! Breakthrough!
 - It's a sunny morning in Berlin! And, both Nanos show the same results: https://thingspeak.com/channels/81896
 - Cleared channel on thingspeak.
 
