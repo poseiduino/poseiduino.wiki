@@ -1,5 +1,18 @@
 # Diary
 
+## 31.01.2016
+
+- First rough sketch of dive process. Version 0.1
+- And drawed an illustration
+
+[[/images/poseiduino_dive_sketch.jpg]]
+
+## 29.02.2016
+
+- The battery driven arduinos are off.
+- Gave a NanoESP to my brothers as a present.
+- Ordered motor shield and other stuff ...
+
 ## 28.02.2016
 
 - Started reading about servos. It's easy. We need an oar!
