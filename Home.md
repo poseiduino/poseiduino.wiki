@@ -1,5 +1,11 @@
 # Diary
 
+## 04.02.2016
+
+- bought bottle, dough scrapers and hot glue
+
+[[/images/poseiduino_one.jpg]] 
+
 ## 31.01.2016
 
 - First rough sketch of dive process. Version 0.1
