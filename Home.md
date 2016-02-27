@@ -1,5 +1,24 @@
 # Diary
 
+## 27.02.2016
+
+- Built a dry run model with an ventilator, lego bricks, motor shield:
+
+[[/images/poseiduino_dryrun-model_side.jpg]] 
+
+-- Changed two pins: servo is now on PIN 5, motor is on PIN 9, 12 and 3. 
+
+[[/images/poseiduino_dryrun-model_top.jpg]] 
+
+
+## 20.02.2016
+
+- Motor shield arrived finally. First experiences with a dc motor.
+
+## Mid of february
+
+- Waited a long time for my motor shield. lost ...
+
 ## 04.02.2016
 
 - bought bottle, dough scrapers and hot glue
