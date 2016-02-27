@@ -8,7 +8,7 @@
 
 -- Changed two pins: servo is now on PIN 5, motor is on PIN 9, 12 and 3. 
 
-[[/images/poseiduino_dryrun-model_top.jpg]] 
+[[/images/poseiduino_dryrun-model_top.JPG]] 
 
 
 ## 20.02.2016
