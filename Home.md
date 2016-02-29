@@ -1,5 +1,10 @@
 # Diary
 
+## 29.02.2016
+
+- Started to write a Poseiduino Library. It should hide the technical parts, and describe Arduino as a submarine, its engines, its laboratory, the schedule of a dive ... 
+- The Library is in branch dev-lib.
+
 ## 27.02.2016
 
 - Built a dry run model with an ventilator, lego bricks, motor shield:
