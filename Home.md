@@ -1,5 +1,9 @@
 # Diary
 
+## 12.03.2016
+
+- Started experiments with a MOSFET for compressing the motor circuit (no need for motor shield)
+
 ## 29.02.2016
 
 - Started to write a Poseiduino Library. It should hide the technical parts, and describe Arduino as a submarine, its engines, its laboratory, the schedule of a dive ... 
