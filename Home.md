@@ -1,5 +1,12 @@
 # Diary
 
+## 19.03.2016
+
+- Soldered a [[MOSFET-Circuit|MOSFET Engine|]]
+- Cut construction in styrofoam
+
+[[/images/poseiduino_v0_5.JPG]] 
+
 ## 12.03.2016
 
 - Started experiments with a MOSFET for compressing the motor circuit (no need for motor shield)
