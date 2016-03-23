@@ -2,7 +2,7 @@
 
 ## 23.03.2016
 
-- Started documenting [[Poseiduino-Mosfet]] as v0.1
+- Started documenting [[Poseiduino-v0.1]] as Version 0.1
 
 ## 19.03.2016
 
